@@ -1,0 +1,109 @@
+body {
+  font-family: "Archivo", sans-serif;
+  background-color: #ffeded;
+}
+
+section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+/* container */
+.container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  border-radius: 10px;
+  background-color: white;
+  width: 700px;
+  height: 340px;
+}
+/* bagian kiri */
+.image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f6f6f6;
+  border-radius: 10px;
+  width: 300px;
+  height: 320px;
+}
+img {
+    width: 200px;
+    height: auto;
+    
+}
+
+/* bagian kanan */
+.desc {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+}
+.fitur{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-top: -15px;
+    
+}
+.mini-box{
+    background-color: #666666;
+    margin: 10px;
+    border-radius: 5px;
+    color: white;
+    padding: 7px 15px;
+    font-size: 10px;
+    cursor: pointer;
+}
+.order{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 50px;
+
+}
+.buy-btn{
+    background-color: #000000;
+    border: 2.3px solid #000000;
+    border-radius: 7px;
+    color: white;
+    padding: 12px 30px;
+    font-size: 14px;
+    cursor: pointer;
+}
+.view-details{
+    background-color: #ffffff;
+    border: 2px solid #000000;
+    border-radius: 7px;
+    color: rgb(0, 0, 0);
+    padding: 12px 30px;
+    font-size: 14px;
+    cursor: pointer;
+}
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    justify-content: space-around;
+    width: 90%;
+    height: auto;
+  }
+  .image, .desc {
+    width: 90%;
+    height: auto;
+    margin: 20px;
+  }
+  .order {
+    
+    gap: 20px;
+  }
+  .mini-box{
+    margin: 5px;
+    padding: 12px 17px;
+    font-size: 8px;
+    
+  }
+}
